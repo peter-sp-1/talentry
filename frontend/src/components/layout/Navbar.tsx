@@ -75,7 +75,7 @@ function Navbar() {
                 Log in
               </a>
 
-              <Button >
+              <Button className="w-full">
                 Get Started Free
               </Button>
             </div>
